@@ -7,7 +7,7 @@
   <title>HARU ToDo | Ryo Yokoyama's Portfolio</title>
   <script>(function(){try{var t=localStorage.getItem('portfolio-theme-v2');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@400;500;600&amp;display=swap" rel="stylesheet">
 </head>
@@ -33,7 +33,7 @@
   </header>
 
   <div class="page-hero">
-    <p class="page-hero-label">WEB APPLICATION</p>
+    <p class="page-hero-label">自主制作 ／ WEB APPLICATION</p>
     <h1 class="page-hero-title">HARU ToDo</h1>
   </div>
 
@@ -56,9 +56,10 @@
     <h1 class="detail-title">HARU ToDo</h1>
     <p class="detail-subtitle">WEB APPLICATION / TASK MANAGER — 個人向け習慣管理</p>
 
-    <div class="detail-thumb">
-      <img loading="lazy" src="images/todo.jpg" alt="HARU ToDo" class="detail-thumb-bg" style="object-fit: cover; object-position: top; width: 100%; height: 100%;">
-    </div>
+    <figure class="project-capture" id="app-screen">
+      <a href="images/todo.jpg"><img src="images/todo.jpg" alt="HARU ToDoのタスク管理画面" width="1162" height="778"></a>
+      <figcaption>HARU ToDoの操作画面。タスクをリストに分け、期日や完了の状態を管理できます。画像を選ぶと原寸で開きます。</figcaption>
+    </figure>
 
     <div class="detail-body">
       <div class="detail-desc">
@@ -72,7 +73,7 @@
         <p>市場のToDoアプリは機能過多になりがちで「どこから使えばいいか分からない」という問題がある。シンプルに始められて、使うほどに自分色にカスタマイズできる──「長く使い続けられるタスク管理ツール」を設計することが本制作の出発点だった。</p>
 
         <h2>制作概要</h2>
-        <p>Flask + SQLiteで構築した、デスクトップ・Web両対応のタスク管理アプリです。ポメラニアンをマスコットキャラクターに据えたポップでかわいいデザインが特徴で、シンプルなToDoアプリにとどまらず、カスタムリストやテーマ変更など多彩な機能を実装しました。Web版はRender.comで公開しており、Windows向けのexeファイルも配布しています。</p>
+        <p>FlaskとSQLiteで制作した、Web・デスクトップ両対応のタスク管理アプリです。カスタムリストでタスクを分け、テーマやアクセントカラーを変更できます。ここでは実画面と機能を紹介します。</p>
 
         <h2>主な機能</h2>
         <p>タスクの追加・完了・重要フラグ・期日設定・並び替えといった基本的なタスク管理機能に加え、カスタムリストとグループによる整理機能を実装しています。デザイン面では16テーマ × 12アクセントカラーの組み合わせによる高いカスタマイズ性を持ち、自分好みの見た目に変更できます。</p>
@@ -98,8 +99,6 @@
           </div>
         </div>
 
-        <h2>利用上の注意</h2>
-        <p>Web版はRender.comの無料プランで運用しているため、しばらくアクセスがない状態だとサーバーがスリープします。初回アクセス時に30〜60秒ほど待ち時間が発生する場合があります。exe版はコード署名未対応のため、起動時にWindowsのSmartScreen警告が表示されますが、「詳細情報」→「実行」で起動できます。</p>
 
       </div>
 
@@ -139,8 +138,8 @@
         </div>
         <div class="detail-meta-item">
           <p class="detail-meta-label">LINK</p>
-          <a href="https://haru-todo.onrender.com" target="_blank" class="btn-link">
-            <i class="fas fa-external-link-alt"></i> オンラインデモ
+          <a href="images/todo.jpg" class="btn-link">
+            <i class="fas fa-image" aria-hidden="true"></i> 操作画面を原寸で見る
           </a>
           <a href="https://github.com/Ridley08/haru-todo/releases/download/v1.0.0/HARU.exe" download="HARU.exe" class="btn-link">
             <i class="fas fa-download"></i> exeダウンロード（約15MB）
@@ -153,7 +152,7 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <span class="footer-side"></span>
+      <a class="footer-profile" href="https://crowdworks.jp/public/employees/3570424">CrowdWorksプロフィール</a>
       <p class="footer-copy">&copy; 2026 Ryo Yokoyama's Portfolio</p>
       <button class="back-to-top" id="backToTop" type="button">Back to top <i class="fas fa-arrow-up"></i></button>
     </div>

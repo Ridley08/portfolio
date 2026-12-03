@@ -7,8 +7,7 @@
   <link rel="icon" type="image/png" href="images/portfolio-icon.png">
   <title>Ryo Yokoyama | Portfolio</title>
   <script>(function(){try{var t=localStorage.getItem('portfolio-theme-v2');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
-  <link rel="preload" as="image" href="images/top.jpg">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +33,7 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <img class="hero-art" src="images/top.jpg" alt="湿地の上で大きく羽を広げ、飛び立つハシビロコウ" width="2400" height="1792" fetchpriority="high">
+      <img class="hero-art" src="images/shoebill-flight-1600.webp" srcset="images/shoebill-flight-800.webp 800w, images/shoebill-flight-1600.webp 1600w, images/shoebill-flight-2400.webp 2400w" sizes="100vw" alt="湿地の上で大きく羽を広げ、飛び立つハシビロコウ" width="2400" height="1792" fetchpriority="high">
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="hero-kicker">WEB &amp; VISUAL DESIGN</p>
@@ -59,7 +58,7 @@
           <h3 class="service-name">コーディング</h3>
           <p class="service-label">CODING</p>
           <i class="fas fa-laptop-code service-icon" aria-hidden="true"></i>
-          <p class="service-desc">HTML・CSSでデザインを丁寧に再現。画面の大きさを問わず、読みやすく使いやすいサイトを制作します。</p>
+          <p class="service-desc">HTML・CSSでデザインを再現します。WordPressサイトの更新や、PHPを用いたテンプレートのカスタマイズにも対応しています。</p>
           <span class="service-more">制作実績を見る <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
         </a>
         <a href="works-website.html" class="service-card reveal">
@@ -69,7 +68,7 @@
           <p class="service-desc">目的と想いを整理し、伝わる構成と迷わず使える導線を考えます。見た目と使いやすさを大切にしています。</p>
           <span class="service-more">制作実績を見る <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
         </a>
-        <a href="works-image.html" class="service-card reveal">
+        <a href="works-client.html" class="service-card reveal">
           <h3 class="service-name">ビジュアル制作</h3>
           <p class="service-label">VISUAL DESIGN</p>
           <i class="fas fa-paint-brush service-icon" aria-hidden="true"></i>
@@ -85,8 +84,21 @@
         </a>
       </div>
       <ul class="tool-list" aria-label="使用技術とツール">
-        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Photoshop</li><li>Illustrator</li>
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>WordPress</li><li>PHP</li><li>Photoshop</li><li>Illustrator</li>
       </ul>
+      <section class="commission" id="commission" aria-labelledby="commission-title">
+        <div>
+          <h3 id="commission-title">ご依頼について</h3>
+          <p>つくりたいもの、使う場所、ご希望の公開日をお聞かせください。</p>
+          <a class="text-link" href="contact.html">見積もりを相談する <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <dl class="fact-list">
+          <div><dt>料金の目安</dt><dd>時間単価800〜1,200円（CrowdWorks掲載額）。一式でのご依頼は、ページ数や印刷物の点数に合わせてお見積もりします。</dd></div>
+          <div><dt>進め方</dt><dd>ヒアリング → 初稿のご確認 → 修正 → 納品</dd></div>
+          <div><dt>納期の目安</dt><dd>内容により最短3日から対応可能です。素材の有無と修正範囲を確認し、初稿日と納品日を事前にお伝えします。</dd></div>
+          <div><dt>ご連絡方法</dt><dd>フォーム・メール・<a href="https://crowdworks.jp/public/employees/3570424">CrowdWorks</a>でご相談を承ります。打ち合わせはChatwork・Slack・Zoomにも対応しています。</dd></div>
+        </dl>
+      </section>
     </section>
 
     <section class="works section-band" id="works" aria-labelledby="works-title">
@@ -94,10 +106,19 @@
         <h2 class="section-title" id="works-title">Works</h2>
         <p class="section-note">これまでの制作実績</p>
       </div>
+      <a class="client-feature" href="works-client.html">
+        <div>
+          <p class="cat-label">実案件 ／ CLIENT WORK</p>
+          <h3>靴下ブランドの販促物一式</h3>
+          <p>店頭のポスターから、お客様に届くはがきDMまで。印刷物の制作実績7件。</p>
+        </div>
+        <span class="work-view">担当範囲と制作物 <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <h3 class="personal-heading">自主制作</h3>
       <div class="works-category-grid">
         <a href="works-website.html" class="works-category-card reveal">
           <div class="works-category-thumb cat-website">
-            <img src="images/hashibiro.jpg" alt="はしびろ歯科医院のWebサイト" loading="lazy">
+            <img src="images/work-dental.webp" alt="はしびろ歯科医院のWebサイト" loading="lazy">
           </div>
           <div class="works-category-info">
             <div>
@@ -110,7 +131,7 @@
         </a>
         <a href="works-image.html" class="works-category-card reveal">
           <div class="works-category-thumb cat-image">
-            <img src="images/illustrator_POP1.png" alt="Illustratorで制作した「日々の道具展」のPOP" width="1054" height="1492" loading="lazy">
+            <img src="images/work-pop.webp" alt="Illustratorで制作した「日々の道具展」のPOP" width="1054" height="1492" loading="lazy">
           </div>
           <div class="works-category-info">
             <div>
@@ -123,7 +144,7 @@
         </a>
         <a href="works-webapp.html" class="works-category-card reveal">
           <div class="works-category-thumb cat-webapp">
-            <img src="images/quiz.jpg" alt="Forest Academy Quizの画面" loading="lazy">
+            <img src="images/work-quiz.webp" alt="Forest Academy Quizの画面" loading="lazy">
           </div>
           <div class="works-category-info">
             <div>
@@ -148,10 +169,16 @@
             <p class="about-name">Ryo Yokoyama</p>
             <p class="about-role">フリーランス Web制作者</p>
           </div>
-          <a href="#skills" class="text-link">できること <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <dl class="fact-list profile-facts">
+            <div><dt>拠点</dt><dd>長野県</dd></div>
+            <div><dt>経験</dt><dd>フリーランス歴 約6年</dd></div>
+            <div><dt>対応可能時間</dt><dd>週30〜40時間</dd></div>
+            <div><dt>主な対応領域</dt><dd>Webサイト・LP制作、WordPressのカスタマイズ、店頭販促物・バナーのデザイン</dd></div>
+          </dl>
+          <a href="#commission" class="text-link">ご依頼について <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
         <figure class="about-photo reveal">
-          <img src="images/hero.jpg" alt="静かに佇むハシビロコウの横顔" width="4272" height="2848" loading="lazy">
+          <img src="images/shoebill-profile-1120.webp" srcset="images/shoebill-profile-640.webp 640w, images/shoebill-profile-1120.webp 1120w" sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 560px" alt="静かに佇むハシビロコウの横顔" width="4272" height="2848" loading="lazy">
           <figcaption>SHOEBILL / A QUIET PRESENCE</figcaption>
         </figure>
       </div>
@@ -169,7 +196,10 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <a class="footer-email" href="mailto:yokoyama.ryo8@gmail.com">yokoyama.ryo8@gmail.com</a>
+      <div class="footer-links">
+        <a class="footer-email" href="mailto:yokoyama.ryo8@gmail.com">yokoyama.ryo8@gmail.com</a>
+        <a href="https://crowdworks.jp/public/employees/3570424">CrowdWorksプロフィール</a>
+      </div>
       <p class="footer-copy">&copy; 2026 Ryo Yokoyama</p>
       <button class="back-to-top" id="backToTop" type="button" title="ページ上部へ戻る">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></button>
     </div>
