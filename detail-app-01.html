@@ -5,9 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="images/portfolio-icon.png">
   <title>HARU ToDo | Ryo Yokoyama's Portfolio</title>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ryo Yokoyama Portfolio">
+  <meta property="og:title" content="HARU ToDo | Ryo Yokoyama&#x27;s Portfolio">
+  <meta property="og:url" content="https://ridley08.github.io/portfolio/detail-app-01.html">
+  <meta property="og:image" content="https://ridley08.github.io/portfolio/images/ogp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
   <script>(function(){try{var t=localStorage.getItem('portfolio-theme-v2');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 
-  <link rel="stylesheet" href="style.css?v=22">
+  <link rel="stylesheet" href="style.css?v=23">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@400;500;600&amp;display=swap" rel="stylesheet">
 </head>
@@ -57,7 +66,7 @@
     <p class="detail-subtitle">WEB APPLICATION / TASK MANAGER — 個人向け習慣管理</p>
 
     <figure class="project-capture" id="app-screen">
-      <a href="images/todo.jpg"><img src="images/todo.jpg" alt="HARU ToDoのタスク管理画面" width="1162" height="778"></a>
+      <a href="images/todo.webp"><img decoding="async" src="images/todo.webp" alt="HARU ToDoのタスク管理画面" width="1162" height="778"></a>
       <figcaption>HARU ToDoの操作画面。タスクをリストに分け、期日や完了の状態を管理できます。画像を選ぶと原寸で開きます。</figcaption>
     </figure>
 
@@ -73,16 +82,16 @@
         <p>市場のToDoアプリは機能過多になりがちで「どこから使えばいいか分からない」という問題がある。シンプルに始められて、使うほどに自分色にカスタマイズできる──「長く使い続けられるタスク管理ツール」を設計することが本制作の出発点だった。</p>
 
         <h2>制作概要</h2>
-        <p>FlaskとSQLiteで制作した、Web・デスクトップ両対応のタスク管理アプリです。カスタムリストでタスクを分け、テーマやアクセントカラーを変更できます。ここでは実画面と機能を紹介します。</p>
+        <p>FlaskとSQLiteで制作したタスク管理アプリです。Windows向けのデスクトップアプリ（exe）として配布しています。カスタムリストでタスクを分け、テーマやアクセントカラーを変更できます。ここでは実画面と機能を紹介します。</p>
 
         <h2>主な機能</h2>
         <p>タスクの追加・完了・重要フラグ・期日設定・並び替えといった基本的なタスク管理機能に加え、カスタムリストとグループによる整理機能を実装しています。デザイン面では16テーマ × 12アクセントカラーの組み合わせによる高いカスタマイズ性を持ち、自分好みの見た目に変更できます。</p>
 
         <h2>こだわりポイント</h2>
-        <p>PythonとFlaskをベースにしながら、PyInstallerとpywebviewを組み合わせることでWindowsのexe版も配布できる構成にしました。Web版・デスクトップ版で同一のコードベースを共有しており、メンテナンス性を高めています。CSSを活用したテーマ切り替えは、クラスの付け替えだけで全体の配色が即座に変わる軽量な実装です。</p>
+        <p>PythonとFlaskで組んだ画面をpywebviewでウィンドウとして表示し、PyInstallerで1つのexeファイルにまとめて配布できる構成にしました。Web技術で画面をつくりながら、デスクトップアプリとして起動できます。CSSを活用したテーマ切り替えは、クラスの付け替えだけで全体の配色が即座に変わる軽量な実装です。</p>
 
         <h2>ユーザーへの価値</h2>
-        <p>直感的なUIでタスク管理のハードルを下げ、カスタマイズ機能で「使い続けたくなる」設計にしました。Web版・デスクトップexe版の両対応により、どの環境でも同じ使い心地を実現しています。「機能を絞る」という設計判断そのものが、ストレスフリーな継続利用というUX価値につながっています。</p>
+        <p>直感的なUIでタスク管理のハードルを下げ、カスタマイズ機能で「使い続けたくなる」設計にしました。exeファイルをダウンロードするだけで使い始められます。「機能を絞る」という設計判断そのものが、ストレスフリーな継続利用というUX価値につながっています。</p>
 
         <div class="case-study">
           <div class="case-item">
@@ -95,7 +104,7 @@
           </div>
           <div class="case-item">
             <p class="case-label"><i class="fas fa-check-circle"></i> 結果</p>
-            <p class="case-text">Web版・exe版の両対応でどの環境でも使える実用ツールが完成。「機能より体験」を重視した設計が、タスク管理の本質的な価値につながった。</p>
+            <p class="case-text">Windows向けのexeとして配布できる実用ツールが完成。「機能より体験」を重視した設計が、タスク管理の本質的な価値につながった。</p>
           </div>
         </div>
 
@@ -125,8 +134,6 @@
             <span class="tag">CSS Custom Properties</span>
             <span class="tag">PyInstaller</span>
             <span class="tag">pywebview</span>
-            <span class="tag">gunicorn</span>
-            <span class="tag">Render.com</span>
           </div>
         </div>
         <div class="detail-meta-item">
@@ -138,7 +145,7 @@
         </div>
         <div class="detail-meta-item">
           <p class="detail-meta-label">LINK</p>
-          <a href="images/todo.jpg" class="btn-link">
+          <a href="images/todo.webp" class="btn-link">
             <i class="fas fa-image" aria-hidden="true"></i> 操作画面を原寸で見る
           </a>
           <a href="https://github.com/Ridley08/haru-todo/releases/download/v1.0.0/HARU.exe" download="HARU.exe" class="btn-link">
@@ -158,6 +165,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20"></script>
+  <script src="script.js?v=21"></script>
 </body>
 </html>

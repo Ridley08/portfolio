@@ -140,20 +140,53 @@ document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
 })();
 
 (function () {
-  if (reducedMotion.matches || !('IntersectionObserver' in window)) return;
+  if (reducedMotion.matches) return;
+  // Collection and project pages share the same quiet entrance as the top page.
+  document.querySelectorAll('.gallery-card, .case-study, .detail-story, .paper-figure, .deliverables').forEach(function (el) {
+    el.classList.add('reveal');
+  });
   const elements = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
+  // Elements that arrive together appear one after another, then return to their resting styles.
+  function show(batch) {
+    batch.forEach(function (el, index) {
+      const delay = Math.min(index, 5) * 0.14;
+      el.style.setProperty('--reveal-delay', delay + 's');
+      el.classList.add('visible');
+      setTimeout(function () {
+        el.classList.remove('reveal-ready', 'visible');
+        el.style.removeProperty('--reveal-delay');
+      }, (2 + delay) * 1000);
     });
-  }, { threshold: 0.08 });
+  }
+  // Anything that has reached the lower edge of the screen is shown, including
+  // elements passed over by a jump link, so nothing stays hidden above the reader.
+  let pending = [];
+  let ticking = false;
+  function check() {
+    ticking = false;
+    const limit = window.innerHeight * 0.94;
+    const batch = pending.filter(function (el) { return el.getBoundingClientRect().top < limit; });
+    if (!batch.length) return;
+    pending = pending.filter(function (el) { return batch.indexOf(el) === -1; });
+    show(batch);
+    if (!pending.length) {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    }
+  }
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(check);
+  }
   elements.forEach(function (el) {
     if (el.getBoundingClientRect().top > window.innerHeight) {
       el.classList.add('reveal-ready');
-      observer.observe(el);
+      pending.push(el);
     }
   });
+  if (pending.length) {
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+  }
 })();
